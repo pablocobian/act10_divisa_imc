@@ -1,0 +1,37 @@
+body{
+    background-image:url('../images/bob.jpg');
+    background-size: cover;         
+    background-repeat: no-repeat;   
+    background-position: center;    
+    background-attachment: fixed; 
+    height: 100vh;   
+    margin: 0;             
+}
+
+#navegador{
+    margin-left: 0px;
+}
+h1{
+    color: red;
+}
+.container{
+    background-color: rgba(230, 240, 240, 0.418);
+    margin-left: 400px;
+    width: 400px;
+    height: 300px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.527);
+}   
+#cantidad{
+    margin-top: 15px;
+    width: 300px;
+}
+label{
+    margin-top: 5px;
+}
+footer{
+    color: white;
+    background-color: rgb(44, 41, 90);
+    text-align: center;
+    padding: 10px;
+    margin-top: 150px;
+}

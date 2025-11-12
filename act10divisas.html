@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/convertidor.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <ul id="navegador" class="nav nav-tabs">
+            <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="act10divisas.html">CONVERTIR DIVISAS</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-bg-dark" href="act10imc.html">PESO CORPORAL</a>
+            </li>
+        </ul>
+        <h1 id="convertidor" class="text-light">Convertidor de Divisas</h1>
+    </header>
+    <main class="container">
+        <section class="formulario">
+            <form id="forma">
+                <label for="cantidad">Monto a convertir</label>
+                <input type="number"  class="cuadro" id="cantidad" placeholder="Ingresa la cantidad en MXN"  required>
+            </form>
+        </section>
+        <section class="resultado">
+            <h2>Conversion</h2>
+            <p id="resultado"></p>
+        </section>
+    </main>
+    <script src="js/convertidor.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <footer>
+    <nav>
+        <p> &copy;Juan Pablo Cobian Nachez</p>
+     </nav>
+</footer>
+</body>
+</html>
